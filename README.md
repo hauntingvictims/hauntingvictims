@@ -1,16 +1,38 @@
-## Hi there 👋
+##
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=4500&pause=100&color=F7F7F7&background=000000&center=true&vCenter=true&width=1000&height=435&lines=Haunting+Victims;%3C%5C3)
 
-<!--
-**hauntingvictims/hauntingvictims** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Shooting%20Star.png" alt="Shooting Star" width="24" height="24" /> Info:
+```csharp
+namespace HauntingVictims
+{
 
-Here are some ideas to get you started:
+    public class Lord
+    {
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+        public string Name = "Haunting Errors^^";
+        public string[] Specialties { get; } = 
+        { 
+            "Getting 0days",
+            "Hosting",
+            "Reverse Engineering"
+        };
+
+        public void MonsterAbsoluteZero(int cans)
+        {
+            if (cans >= 2)
+                Console.WriteLine("Time to do some magic0_0");
+        }
+    }
+}
+```
+
+
+##  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Milky%20Way.png" alt="Milky Way" width="24" height="24" /> Working with: 
+![Skills](https://skills.syvixor.com/api/icons?i=ida,cpp,csharp,archlinux,raspberrypi,esp32,ghidra,hyprland,java,lua,rust&perline=12&radius=40)
+
+
+
+## 
+![cat](https://github.com/user-attachments/assets/39f52e2c-b293-4b29-9908-56ac2ed15992)
+
+
