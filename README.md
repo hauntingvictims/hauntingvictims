@@ -9,7 +9,7 @@ namespace HauntingVictims
     public class Lord
     {
 
-        public string Name = "Haunting Errors^^";
+        public string Name = "Haunting http400^^";
         public string[] Specialties { get; } = 
         { 
             "Getting 0days",
@@ -20,7 +20,7 @@ namespace HauntingVictims
         public void MonsterAbsoluteZero(int cans)
         {
             if (cans >= 2)
-                Console.WriteLine("Time to do some magic0_0");
+                Console.WriteLine("Time to do some sh0_0");
         }
     }
 }
