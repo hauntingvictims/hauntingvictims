@@ -14,7 +14,7 @@ namespace HauntingVictims
         { 
             "Getting 0days",
             "Hosting",
-            "Reverse Engineering"
+            "Reversing"
         };
 
         public void MonsterAbsoluteZero(int cans)
